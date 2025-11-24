@@ -1,0 +1,23 @@
+# Robots.txt for Woovelt - Fintech Comparison Platform
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Specific crawler rules
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Sitemap location
+Sitemap: https://woovelt.com/sitemap.xml
